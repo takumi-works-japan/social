@@ -1,0 +1,58 @@
+[
+  {
+    "id": "twj-jp-001-01",
+    "date": "2026-12-22",
+    "publish_at_jst": "2026-12-22T19:00:00+09:00",
+    "account": null,
+    "image_urls": [
+      "https://takumi-works-japan.github.io/social/domestic/01.png"
+    ],
+    "caption": "配信の休憩をカットしたあと、概要欄の目次を一つずつ直していませんか？\n\n冒頭30秒と休憩1分20秒を削ると、「12:15 まとめ」は「10:25 まとめ」に。Cut Noteは、元の目次と削除区間を貼ると、残った見出しの時刻をまとめて計算します。\n\nPCのブラウザーで使える買い切り300円のツールです。動画のアップロードは不要。詳しくはプロフィールのリンクから。\n\n#動画編集 #YouTube配信 #タイムスタンプ #配信者向け",
+    "alt_text": "冒頭30秒と休憩1分20秒を削ると、12分15秒の目次は10分25秒に。",
+    "theme": "商品紹介",
+    "product_url": "https://takumiworksjp.booth.pm/items/9436021",
+    "status": "draft"
+  },
+  {
+    "id": "twj-jp-001-02",
+    "date": "2026-12-24",
+    "publish_at_jst": "2026-12-24T19:00:00+09:00",
+    "account": null,
+    "image_urls": [
+      "https://takumi-works-japan.github.io/social/domestic/02.png"
+    ],
+    "caption": "「やっぱり最初の挨拶は残そう」と思ったときのために。\n\n目次を直す前に、メモを一枚複製して「編集前」と「公開用」に分けておきます。切る場所を変えたら、編集前のメモに戻って計算。これなら、同じ30秒をうっかり二度引くミスを防ぎやすくなります。\n\nみなさんは編集前の目次をどこに残していますか？\n\n#動画編集のコツ #配信アーカイブ #作業効率化",
+    "alt_text": "編集前の目次を複製し、元の時刻と補正後の時刻を分けるコツ。",
+    "theme": "仕事の工夫",
+    "product_url": "https://takumiworksjp.booth.pm/items/9436021",
+    "status": "draft"
+  },
+  {
+    "id": "twj-jp-001-03",
+    "date": "2026-12-26",
+    "publish_at_jst": "2026-12-26T19:00:00+09:00",
+    "account": null,
+    "image_urls": [
+      "https://takumi-works-japan.github.io/social/domestic/03.png"
+    ],
+    "caption": "03:40 休憩\n05:00 実演\n\nこの休憩を丸ごと切ったら、目次の「休憩」はどうする？\n\nCut Noteでは、03:40の見出しは補正後の目次から外し、05:00の「実演」は03:40に移します。この例で削るのは休憩だけです。\n\n外れた見出しも別に表示します。残したかった話題まで消えていないか、最後に確認できるようにしました。\n\n#開発の裏側 #動画編集 #ものづくり",
+    "alt_text": "03:40から05:00までをカットしたとき、休憩の見出しを別に表示する仕組み。",
+    "theme": "開発の裏側",
+    "product_url": "https://takumiworksjp.booth.pm/items/9436021",
+    "status": "draft"
+  },
+  {
+    "id": "twj-jp-001-04",
+    "date": null,
+    "publish_at_jst": null,
+    "account": null,
+    "image_urls": [
+      "https://takumi-works-japan.github.io/social/domestic/04.png"
+    ],
+    "caption": "Cut Noteに「1分5秒」を入力するなら、1:05 と書きます。\n\n時刻でエラーが出たら、まず秒の桁数を確認。1時間を超える場合は 1:00:05 のように書けます。\n\n次の編集のために保存しておくと便利です。\n\n#動画編集 #タイムスタンプ #配信準備",
+    "alt_text": "1分5秒は1:5ではなく1:05。秒を2桁にそろえる。",
+    "theme": "入力のコツ",
+    "product_url": "https://takumiworksjp.booth.pm/items/9436021",
+    "status": "draft"
+  }
+]
